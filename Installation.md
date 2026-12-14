@@ -25,12 +25,12 @@ If a file is partially staged, Bun stops the commit to protect the unstaged edit
 
 ## Plugin id and name
 
-Install the contents of `dist` in `<plugins directory>/kialisto-assistant-app`. Kialisto is unsigned.
+Install the contents of `dist` in `<plugins directory>/vshuraeff-kialisto-app`. Kialisto is unsigned.
 To load it, add its id to your Grafana configuration.
 
 ```ini
 [plugins]
-allow_loading_unsigned_plugins = kialisto-assistant-app
+allow_loading_unsigned_plugins = vshuraeff-kialisto-app
 ```
 
 `src/plugin.json` defines the id and display name. To override them for one build, set `PLUGIN_ID`

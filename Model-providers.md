@@ -120,7 +120,7 @@ organization administrator try any address that the outbound policy permits. Eac
 provider, so add the origin of each provider from the table that you want to allow.
 
 ```ini
-[plugin.kialisto-assistant-app]
+[plugin.vshuraeff-kialisto-app]
 model_allowed_origins = https://models.example.com, http://model.internal:8080
 ```
 

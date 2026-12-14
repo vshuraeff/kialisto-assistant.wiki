@@ -63,7 +63,7 @@ Set the installation default in Grafana's ini file and restart each replica. Rep
 and the example host, database, role and file paths.
 
 ```ini
-[plugin.kialisto-assistant-app]
+[plugin.vshuraeff-kialisto-app]
 postgres = {"host":"db.example.org","port":5432,"database":"assistant","user":"assistant"}
 postgres_password_file = /run/secrets/assistant-login
 mcp_key_file = /run/secrets/assistant-key

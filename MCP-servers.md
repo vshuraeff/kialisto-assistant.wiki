@@ -3,7 +3,7 @@
 To permit Streamable HTTP endpoints, set their exact origins in the plugin's Grafana ini section and restart Grafana.
 
 ```ini
-[plugin.kialisto-assistant-app]
+[plugin.vshuraeff-kialisto-app]
 mcp_allowed_origins = https://metrics.example.com, https://inventory.example.com:8443
 ```
 
